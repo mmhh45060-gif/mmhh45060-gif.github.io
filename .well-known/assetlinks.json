@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alsultan.realestate",
+      "sha256_cert_fingerprints": [
+        "4E:4C:84:3B:35:CA:81:A6:04:3C:FD:85:F2:40:EC:4A:CE:A7:5B:95:D6:B5:00:B8:53:2C:40:1D:B2:DB:E9:68"
+      ]
+    }
+  }
+]
