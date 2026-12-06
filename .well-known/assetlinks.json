@@ -1,15 +1,8 @@
-
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.alsultan.realestate",
-      "sha256_cert_fingerprints": [
-        "4E:4C:84:3B:35:CA:81:A6:04:3C:FD:85:F2:40:EC:4A:CE:A7:5B:95:D6:B5:00:B8:53:2C:40:1D:B2:DB:E9:68"
-      ]
-    }
-  }
-]
+[{
+"relation": ["delegate_permission/common.handle_all_urls"],
+"target": {
+"namespace": "android_app",
+"package_name": "com.alsultan.realestate",
+"sha256_cert_fingerprints": ["A1:54:48:B9:2E:D5:10:77:E4:52:59:D8:45:CB:DA:96:F1:44:E3:26:A5:1C:F3:63:3D:91:C7:5E:22:21:12:D0"]
+}
+}]
